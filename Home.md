@@ -25,10 +25,14 @@ _**消息队列的使用**_
 1. 在接受消息的地方导入 #import "YJHMessageQueue.h"
 2. 创建 YJHMessageQueueManger 对象 [[YJHMessageQueueManger alloc] init];
 3. 将自定义view 添加到视图上面
-4. 在接受消息的地方创建 YJHMessageOperation 对象，
+4. 在接受消息的地方创建 YJHMessageOperation 对象
+
 [[YJHMessageOperation alloc] initWithAnimationView:self.translationView duration:i];
+
 并将 YJHMessageOperation 对象添加进 YJHMessageQueueManger 对象中的 operationQueue
+
 例如：
+
 YJHMessageOperation *operation = [[YJHMessageOperation alloc] initWithAnimationView:self.scrollView duration:i];
 [self.manager.operationQueue addOperation:operation];
 
