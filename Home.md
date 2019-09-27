@@ -8,9 +8,12 @@ YJHMessageQueue 是一个用于消息队列中自定义view按一定时间显示
 * 需使用XCode 8.0以上的版本进行编译
 
 **安装**
+一、cocoapods集成
 1. 需安装cocoapods
 2. 在podfile文件中加入 pod 'YJHMessageQueue',
 3. podfile文件夹所在目录执行 pod install
+
+二、将 YJHMessageQueue 文件夹拖入本地项目即可使用
 
 **使用**
 
